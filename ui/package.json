@@ -25,7 +25,7 @@
     "date-fns": "^2.30.0",
     "flag-icons": "^7.5.0",
     "google-libphonenumber": "^3.2.33",
-    "http-proxy-middleware": "^2.0.0",
+    "http-proxy-middleware": "^2.0.12",
     "js-file-download": "^0.4.9",
     "lodash": "^4.17.11",
     "maplibre-gl": "^5.15.0",
